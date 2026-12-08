@@ -30,9 +30,9 @@ Maintained by **Eng. Ibrahim Elghazaly** (`AI Solutions Lead @ ELARABY Group | F
 
 1. **[n8n-multi-agent-executive-assistant](https://github.com/madonamero8-ship-it/n8n-multi-agent-executive-assistant)** — Production n8n Multi-Agent Executive Assistant (OpenAI / Ollama + DeepSeek Search + Google Workspace + Gmail/WhatsApp Human-in-the-Loop + Docker).
 2. **[arabic-data-analyst-ai-agent](https://github.com/madonamero8-ship-it/arabic-data-analyst-ai-agent)** — Bilingual Arabic/English CSV, Excel & SQL Data Analyst AI Agent with automated KPI reports and charts.
-3. **[enterprise-local-rag-arabic](https://github.com/madonamero8-ship-it/enterprise-local-rag-arabic)** — 100% On-Premise Private Arabic RAG using Ollama, Qwen/Llama, and Docker (zero cloud data leakage for finance/legal/HR teams).
-4. **[whatsapp-ai-agent-n8n-starter](https://github.com/madonamero8-ship-it/whatsapp-ai-agent-n8n-starter)** — 24/7 Gulf & Egyptian Arabic WhatsApp AI Sales/Support Agent with n8n + CRM handoff.
-5. **[arabic-mcp-business-tools](https://github.com/madonamero8-ship-it/arabic-mcp-business-tools)** — Model Context Protocol (MCP) server exposing business SQL/reporting tools to Claude, Cursor & AI Agents.
+3. **[private-arabic-local-rag](https://github.com/madonamero8-ship-it/private-arabic-local-rag)** — 100% On-Premise Private Arabic RAG using Ollama, Qwen/Llama, and Docker (zero cloud data leakage for finance/legal/HR teams).
+4. **[arabic-whatsapp-crm-ai-agent](https://github.com/madonamero8-ship-it/arabic-whatsapp-crm-ai-agent)** — 24/7 Gulf & Egyptian Arabic WhatsApp AI Sales/Support Agent with n8n + CRM handoff.
+5. **[mcp-enterprise-business-server](https://github.com/madonamero8-ship-it/mcp-enterprise-business-server)** — Model Context Protocol (MCP) server exposing business SQL/reporting tools to Claude, Cursor & AI Agents.
 6. **[genai-arabic-video-studio](https://github.com/madonamero8-ship-it/genai-arabic-video-studio)** — Arabic RTL commercial subtitle & GenAI promo video assembly pipeline for Reels, Shorts & Snapchat Spotlight.
 
 ---
