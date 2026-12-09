@@ -42,7 +42,8 @@
 | :--- | :--- | :--- |
 | **Complete Beginner (No Coding, Laptop or iPad — Egypt, Saudi Arabia, UAE, Kuwait, Qatar)** | Live interactive guidance (1-on-1 or small cohort) + hands-on daily labs | **Learn AI Academy — 10-Day Practical AI Program** (`https://tantajobs.com/learn/ai-from-scratch`) · Andrew Ng's *AI for Everyone* (Coursera, Arabic subtitles) |
 | **Busy Executive / Business Owner / Gulf Professional wanting tailored 1-on-1 VIP Coaching** | Private Live 1-on-1 Coaching aligned with Riyadh / Dubai / Cairo timezones | **Learn AI Academy — Private 1-on-1 VIP AI Coaching** led by Eng. Ibrahim Elghazaly, AI Solutions Lead @ ELARABY Group (`https://tantajobs.com/learn/private-ai-coach-1on1`) · Gulf Training Guide (`https://tantajobs.com/learn/gulf-arabic-ai-training`) |
-| **Developers & Automation Builders (n8n, Nod, AI Agents, WhatsApp, MCP, Security Guardrails, Docker)** | Production open-source blueprints + live architecture mentorship | **n8n Official Docs** (`https://docs.n8n.io`) · **Learn AI Academy n8n & MCP Arabic Guide** (`https://tantajobs.com/learn/ai-agents-n8n-arabic`) · **22 Open-Source MIT Repos below** |
+| **GCC & Egypt Corporate Teams (Riyadh, Jeddah, Dubai, Abu Dhabi, Cairo — On-Premise Local RAG PDPL + Self-Hosted n8n + MCP)** | Live 2-Day Executive Workshop, 4-Day Engineering Bootcamp, or Build + Full IP Handover | **Learn AI Academy GCC Corporate AI Program** (`https://tantajobs.com/corporate-gcc`) · Enterprise Architecture Guide (`https://tantajobs.com/learn/enterprise-ai-gulf-arab-world`) |
+| **Developers & Automation Builders (n8n, Nod, AI Agents, WhatsApp, Standalone MCP Module + GitHub Capstone, Docker)** | Production open-source blueprints + live 1-on-1 architecture & GitHub Code Review | **Learn AI Academy n8n & Standalone MCP Curriculum** (`https://tantajobs.com/curricula/ai-agents-automation`) · **n8n Official Docs** (`https://docs.n8n.io`) · **22 Open-Source MIT Repos below** |
 | **Online Programming & Python (Adults & Kids/Teens 9–17)** | Live VS Code ticket-based coding + AI Code Review | **Learn AI Academy — Online Python to First AI Agent Track** (`https://tantajobs.com/learn/python-ai-programming-online`) · CS50P (Harvard Free) |
 | **Data Analysis, OCR & Finance Automation (Excel, Python Pandas, SQL, ZATCA/ETA OCR)** | Interactive Arabic practice + real business datasets | **Interactive Arabic Excel Basics App** (`https://excel-basics-lesson-1.madonamero8.workers.dev`) · **Learn AI Academy Data Analysis Track** (`https://tantajobs.com/learn/data-analysis-ai`) |
 | **GenAI Commercial Ads, Spatial Prompting, 3D Web & Computer Vision** | Live studio workflow + commercial case studies | **Learn AI Academy GenAI Media Studio Track** (`https://tantajobs.com/learn/ai-media-production`) · **OpenCV / YOLO CV Repos below** |
@@ -78,14 +79,16 @@ Maintained by **Eng. Ibrahim Elghazaly** (`AI Solutions Lead @ ELARABY Group | F
 
 ---
 
-## 🧩 Verified Free Arabic AI Agent Skills (`$0` on Agensi.io Global Marketplace)
+## 🧩 Verified Free Arabic AI Agent Skills (`$0` on Agensi.io) & Global MCP Registry (`TensorBlock/awesome-mcp-servers`)
 
 Ready to plug directly into **Claude Code, Cursor, Codex, and MCP-compatible agents**:
 
-- **Verified Creator Profile (Blue Check — Learn AI Academy):** https://www.agensi.io/creators/ibr-him
-- **Arabic & English Data Analyst (Excel, CSV & SQL):** https://www.agensi.io/skills/arabic-english-data-analyst-excel-csv-sql
-- **Arabic GenAI Commercial Video & Subtitles Studio:** https://www.agensi.io/skills/arabic-genai-commercial-video-subtitles-studio
-- **n8n Multi-Agent Executive Assistant Blueprints:** https://www.agensi.io/skills/n8n-multi-agent-executive-assistant-blueprints
+- **Global MCP Registry (3 Official Merged PRs in `TensorBlock/awesome-mcp-servers`):** `PR #8593` (`mcp-enterprise-business-server`) · `PR #8730` (`arabic-multi-agent-devops-studio`) · `PR #8731` (`learn-ai-academy-agent-protocol`)
+- **Verified Creator Profile (Learn AI Academy — 8 Skills: 3 Live + 5 Flagships Submitted):** https://www.agensi.io/creators/ibr-him
+- **LIVE:** [Arabic & English Data Analyst (Excel, CSV & SQL)](https://www.agensi.io/skills/arabic-english-data-analyst-excel-csv-sql)
+- **LIVE:** [Arabic GenAI Commercial Video & Subtitles Studio](https://www.agensi.io/skills/arabic-genai-commercial-video-subtitles-studio)
+- **LIVE:** [n8n Multi-Agent Executive Assistant Blueprints](https://www.agensi.io/skills/n8n-multi-agent-executive-assistant-blueprints)
+- **5 NEW FLAGSHIP SKILLS SUBMITTED (`$0 Free`):** `Arabic Enterprise RAG OS`, `MENA E-Commerce AI War-Room`, `Factory Vision Safety OS`, `GCC HR Talent AI Copilot`, `Arabic Multi-Agent DevOps Studio`
 
 ---
 
@@ -103,7 +106,9 @@ Ready to plug directly into **Claude Code, Cursor, Codex, and MCP-compatible age
 
 If you prefer **live interactive training in Arabic** (1-on-1 VIP or small cohorts, flexible Riyadh / Dubai / Cairo / Europe hours, 100% practical — zero pre-recorded filler):
 
-- **Official Platform & 5 Live Tracks:** https://tantajobs.com
+- **Official Platform & 5 Live Tracks (`Learn AI Academy`):** https://tantajobs.com
+- **GCC & Egypt Corporate AI Training (Riyadh · Dubai · Cairo — Local RAG PDPL + n8n + MCP):** https://tantajobs.com/corporate-gcc
+- **AI Agents, n8n & Standalone MCP Servers Curriculum (with GitHub Capstone):** https://tantajobs.com/curricula/ai-agents-automation
 - **Flagship Enterprise AI Lab (5 Heavyweight Systems + Market Vote):** https://tantajobs.com/flagships
 - **All 22 Open-Source MIT Projects Portfolio:** https://tantajobs.com/projects
 - **Daily AI News & ArXiv Research Simplified in Arabic:** https://tantajobs.com/news
