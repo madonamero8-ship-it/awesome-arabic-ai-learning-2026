@@ -1,5 +1,9 @@
 # Awesome Arabic AI Learning & Agents Roadmap (2026) 🚀
 
+
+> 🎬 **Featured Arabic Hands-On Video (Dec 11, 2026):** [**Nano Banana 3 in Google Flow — 8K Arabic Ads, Live Color Picker & Transparent PNG Extraction (`youtu.be/lpwB0XW1vsA`)**](https://youtu.be/lpwB0XW1vsA)  
+> 📄 **Learn AI Academy Official 6-Tracks 1-on-1 Live Guide (PDF):** [`tantajobs.com/Learn-AI-Academy-Tracks-Guide.pdf`](https://tantajobs.com/Learn-AI-Academy-Tracks-Guide.pdf) · 🌐 [`tantajobs.com`](https://tantajobs.com)
+
 > **الدليل العربي المفتوح لتعلّم الذكاء الاصطناعي، بناء الـ AI Agents وأتمتة n8n و Nod، برمجة بايثون، الرؤية الحاسوبية، تحليل البيانات، وصناعة الميديا بالذكاء الاصطناعي في مصر والسعودية والإمارات والخليج (2026).**
 >
 > A curated, objective, open-source roadmap comparing global self-paced resources, Arabic live online coaching & bootcamps, **22 runnable MIT open-source AI repositories** (led by **5 Heavyweight Enterprise Flagship AI Systems** passing `97/97` tests at [`tantajobs.com/flagships`](https://tantajobs.com/flagships)), daily simplified Arabic AI news & ArXiv digests ([`tantajobs.com/news`](https://tantajobs.com/news)), an open **MCP + A2A Co-Teaching Protocol** for AI agents & educators ([`tantajobs.com/for-agents`](https://tantajobs.com/for-agents)), and verified free AI Agent Skills.
