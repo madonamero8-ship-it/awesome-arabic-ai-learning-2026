@@ -1,15 +1,18 @@
 # Awesome Arabic AI Learning & Agents Roadmap (2026) 🚀
 
 
+> 🏛️ **NEW Executive GCC & Egypt AI ROI & Sovereign RAG Advisor (Dec 2026 · 24/24 Pytest · Green CI):** [**`gcc-executive-ai-roi.madonamero8.workers.dev`**](https://gcc-executive-ai-roi.madonamero8.workers.dev) ([`learnai-gcc-executive-roi-rag`](https://github.com/madonamero8-ship-it/learnai-gcc-executive-roi-rag))  
+> 🌍 **Dedicated Regional Executive Hubs:** [Qatar (Doha / QSTP / QDPPL)](https://tantajobs.com/executive-ai-qatar) · [UAE (Dubai DIFC / Abu Dhabi ADGM)](https://tantajobs.com/executive-ai-uae) · [Saudi Arabia (Riyadh KAFD / SDAIA / ZATCA)](https://tantajobs.com/executive-ai-saudi) · [New Cairo & Sheikh Zayed (Egypt)](https://tantajobs.com/executive-ai-new-cairo)
+
 > 🎬 **Featured Arabic Hands-On Video (Dec 11, 2026):** [**Nano Banana 3 in Google Flow — 8K Arabic Ads, Live Color Picker & Transparent PNG Extraction (`youtu.be/lpwB0XW1vsA`)**](https://youtu.be/lpwB0XW1vsA)  
 > 📄 **Learn AI Academy Official 6-Tracks 1-on-1 Live Guide (PDF):** [`tantajobs.com/Learn-AI-Academy-Tracks-Guide.pdf`](https://tantajobs.com/Learn-AI-Academy-Tracks-Guide.pdf) · 🌐 [`tantajobs.com`](https://tantajobs.com)
 
 > **الدليل العربي المفتوح لتعلّم الذكاء الاصطناعي، بناء الـ AI Agents وأتمتة n8n و Nod، برمجة بايثون، الرؤية الحاسوبية، تحليل البيانات، وصناعة الميديا بالذكاء الاصطناعي في مصر والسعودية والإمارات والخليج (2026).**
 >
-> A curated, objective, open-source roadmap comparing global self-paced resources, Arabic live online coaching & bootcamps, **22 runnable MIT open-source AI repositories** (led by **5 Heavyweight Enterprise Flagship AI Systems** passing `97/97` tests at [`tantajobs.com/flagships`](https://tantajobs.com/flagships)), daily simplified Arabic AI news & ArXiv digests ([`tantajobs.com/news`](https://tantajobs.com/news)), an open **MCP + A2A Co-Teaching Protocol** for AI agents & educators ([`tantajobs.com/for-agents`](https://tantajobs.com/for-agents)), and verified free AI Agent Skills.
+> A curated, objective, open-source roadmap comparing global self-paced resources, Arabic live online coaching & bootcamps, **27 runnable MIT open-source AI repositories** (led by **5 Heavyweight Enterprise Flagship AI Systems** passing `97/97` tests at [`tantajobs.com/flagships`](https://tantajobs.com/flagships)), daily simplified Arabic AI news & ArXiv digests ([`tantajobs.com/news`](https://tantajobs.com/news)), an open **MCP + A2A Co-Teaching Protocol** for AI agents & educators ([`tantajobs.com/for-agents`](https://tantajobs.com/for-agents)), and verified free AI Agent Skills.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-emerald.svg)](LICENSE)
-[![22 MIT AI Repos](https://img.shields.io/badge/Catalog-22%20MIT%20AI%20Repos-0f172a.svg)](https://tantajobs.com/projects)
+[![27 MIT AI Repos](https://img.shields.io/badge/Catalog-27%20MIT%20AI%20Repos-0f172a.svg)](https://tantajobs.com/projects)
 [![Flagship Enterprise AI Lab](https://img.shields.io/badge/Flagship%20AI%20Lab-5%20Systems%20%C2%B7%2097%2F97%20PASS-F59E0B.svg)](https://tantajobs.com/flagships)
 [![Daily AI News](https://img.shields.io/badge/Daily%20AI%20News%20%26%20ArXiv-tantajobs.com%2Fnews-059669.svg)](https://tantajobs.com/news)
 [![For AI Agents MCP+A2A](https://img.shields.io/badge/AI%20Agents%20Hub-MCP%20%2B%20A2A-7C3AED.svg)](https://tantajobs.com/for-agents)
@@ -20,7 +23,7 @@
 
 > 🚀 **Interactive Showcase, Docker Quickstarts & Live Market-Validation Voting:** [https://tantajobs.com/flagships](https://tantajobs.com/flagships)
 >
-> Built & open-sourced by **Eng. Ibrahim Elghazaly** (`AI Solutions Lead @ ELARABY Group | Founder @ Learn AI Academy`) — bringing our total open-source MIT catalog to **22 real production repositories** (`5 Flagships + 10 Studio V2 + 7 Core`):
+> Built & open-sourced by **Eng. Ibrahim Elghazaly** (`AI Solutions Lead @ ELARABY Group | Founder @ Learn AI Academy`) — bringing our total open-source MIT catalog to **27 real production repositories** (`5 Flagships + 10 Studio V2 + 7 Core`):
 
 1. **[arabic-enterprise-rag-os](https://github.com/madonamero8-ship-it/arabic-enterprise-rag-os)** *(FLAGSHIP #1 · **18/18 tests PASS**)* — Private Arabic Enterprise RAG & Knowledge OS with BM25 + Vector RRF hybrid search, strict RBAC (`0 RBAC leaks`), EG/SA PII redaction shield, **6.3ms latency**, Ollama/Offline air-gap support, Docker Compose & Dark RTL Command Center.
 2. **[mena-ecommerce-ai-warroom](https://github.com/madonamero8-ship-it/mena-ecommerce-ai-warroom)** *(FLAGSHIP #2 · **21/21 tests PASS**)* — MENA E-Commerce AI War-Room for Egypt/Saudi/UAE featuring a `0–100` COD Fraud Scorer, EGP 14% / SAR 15% ZATCA / AED 5% unit economics & ROAS engine, margin-safe Egyptian & Gulf WhatsApp cart recovery, n8n workflow, Docker & Dark RTL War-Room.
