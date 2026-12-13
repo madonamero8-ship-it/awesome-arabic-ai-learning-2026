@@ -9,10 +9,10 @@
 
 > **الدليل العربي المفتوح لتعلّم الذكاء الاصطناعي، بناء الـ AI Agents وأتمتة n8n و Nod، برمجة بايثون، الرؤية الحاسوبية، تحليل البيانات، وصناعة الميديا بالذكاء الاصطناعي في مصر والسعودية والإمارات والخليج (2026).**
 >
-> A curated, objective, open-source roadmap comparing global self-paced resources, Arabic live online coaching & bootcamps, **27 runnable MIT open-source AI repositories** (led by **5 Heavyweight Enterprise Flagship AI Systems** passing `97/97` tests at [`tantajobs.com/flagships`](https://tantajobs.com/flagships)), daily simplified Arabic AI news & ArXiv digests ([`tantajobs.com/news`](https://tantajobs.com/news)), an open **MCP + A2A Co-Teaching Protocol** for AI agents & educators ([`tantajobs.com/for-agents`](https://tantajobs.com/for-agents)), and verified free AI Agent Skills.
+> A curated, objective, open-source roadmap comparing global self-paced resources, Arabic live online coaching & bootcamps, **28 runnable MIT open-source AI repositories** (led by **5 Heavyweight Enterprise Flagship AI Systems** passing `97/97` tests at [`tantajobs.com/flagships`](https://tantajobs.com/flagships)), daily simplified Arabic AI news & ArXiv digests ([`tantajobs.com/news`](https://tantajobs.com/news)), an open **MCP + A2A Co-Teaching Protocol** for AI agents & educators ([`tantajobs.com/for-agents`](https://tantajobs.com/for-agents)), and verified free AI Agent Skills.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-emerald.svg)](LICENSE)
-[![27 MIT AI Repos](https://img.shields.io/badge/Catalog-27%20MIT%20AI%20Repos-0f172a.svg)](https://tantajobs.com/projects)
+[![27 MIT AI Repos](https://img.shields.io/badge/Catalog-28%20MIT%20AI%20Repos-0f172a.svg)](https://tantajobs.com/projects)
 [![Flagship Enterprise AI Lab](https://img.shields.io/badge/Flagship%20AI%20Lab-5%20Systems%20%C2%B7%2097%2F97%20PASS-F59E0B.svg)](https://tantajobs.com/flagships)
 [![Daily AI News](https://img.shields.io/badge/Daily%20AI%20News%20%26%20ArXiv-tantajobs.com%2Fnews-059669.svg)](https://tantajobs.com/news)
 [![For AI Agents MCP+A2A](https://img.shields.io/badge/AI%20Agents%20Hub-MCP%20%2B%20A2A-7C3AED.svg)](https://tantajobs.com/for-agents)
@@ -23,7 +23,11 @@
 
 - **English Executive AI Coaching & Architecture Hub (Dubai DIFC · Abu Dhabi ADGM · Doha QFC/QSTP · Riyadh KAFD · New Cairo):** [https://tantajobs.com/en/executive-ai-coaching-gcc](https://tantajobs.com/en/executive-ai-coaching-gcc)
 - **Interactive GCC & Egypt Executive AI ROI & Sovereign RAG Advisor (MIT · 24/24 Pytest PASS):** [https://gcc-executive-ai-roi.madonamero8.workers.dev](https://gcc-executive-ai-roi.madonamero8.workers.dev) ([GitHub Repo](https://github.com/madonamero8-ship-it/learnai-gcc-executive-roi-rag))
-- **2-Page Boardroom Executive Proposal (PDF):** [https://tantajobs.com/LearnAI_Executive_Proposal_GCC_Egypt_2026.pdf](https://tantajobs.com/LearnAI_Executive_Proposal_GCC_Egypt_2026.pdf)
+- **NEW Sovereign AI Compliance & Private RAG Readiness Audit (MIT #28 · 31/31 Pytest PASS · Green CI):** [https://gcc-ai-compliance-audit.madonamero8.workers.dev](https://gcc-ai-compliance-audit.madonamero8.workers.dev) ([GitHub Repo](https://github.com/madonamero8-ship-it/learnai-gcc-ai-compliance-audit))
+- **English City Executive Hubs:** [Dubai & Abu Dhabi (DIFC/ADGM)](https://tantajobs.com/en/executive-ai-dubai-uae) · [Doha & Qatar (QFC/QSTP/QDPPL)](https://tantajobs.com/en/executive-ai-doha-qatar) · [Riyadh & Saudi Arabia (KAFD/SDAIA/ZATCA)](https://tantajobs.com/en/executive-ai-riyadh-saudi) · [New Cairo & Sheikh Zayed (PDPL/ETA)](https://tantajobs.com/en/executive-ai-new-cairo-egypt)
+- **Private Local RAG GCC Blueprint (EN):** [https://tantajobs.com/en/private-local-rag-gcc-enterprise](https://tantajobs.com/en/private-local-rag-gcc-enterprise)
+- **2-Page Boardroom Executive Proposal PDFs:** [English Boardroom Proposal](https://tantajobs.com/LearnAI_Executive_Proposal_EN_GCC_2026.pdf) · [Arabic Boardroom Proposal](https://tantajobs.com/LearnAI_Executive_Proposal_GCC_Egypt_2026.pdf)
+- **Original Arabic Proposal Direct:** [https://tantajobs.com/LearnAI_Executive_Proposal_GCC_Egypt_2026.pdf](https://tantajobs.com/LearnAI_Executive_Proposal_GCC_Egypt_2026.pdf)
 - **Regional Arabic Executive Portals:** [Qatar (Doha / QDPPL)](https://tantajobs.com/executive-ai-qatar) · [UAE (Dubai DIFC / ADGM)](https://tantajobs.com/executive-ai-uae) · [Saudi Arabia (Riyadh KAFD / SDAIA)](https://tantajobs.com/executive-ai-saudi) · [New Cairo & Sheikh Zayed](https://tantajobs.com/executive-ai-new-cairo)
 - **2026 Engineering & Buyer Guides:** [DEV.to Technical Buyer Guide](https://dev.to/ibrahim_elghazaly_ai/executive-1-on-1-ai-coaching-private-local-rag-in-dubai-difc-doha-qfc-riyadh-kafd-new-2hgk) · [Hashnode Sovereign RAG Blueprint](https://learnaiacademy.hashnode.dev/executive-ai-coaching-private-rag-dubai-doha-riyadh-cairo)
 
