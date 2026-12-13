@@ -19,6 +19,16 @@
 
 ---
 
+## 🏛️ NEW: Executive 1-on-1 AI Coaching & Sovereign RAG Hubs (Dubai, Doha, Riyadh & New Cairo)
+
+- **English Executive AI Coaching & Architecture Hub (Dubai DIFC · Abu Dhabi ADGM · Doha QFC/QSTP · Riyadh KAFD · New Cairo):** [https://tantajobs.com/en/executive-ai-coaching-gcc](https://tantajobs.com/en/executive-ai-coaching-gcc)
+- **Interactive GCC & Egypt Executive AI ROI & Sovereign RAG Advisor (MIT · 24/24 Pytest PASS):** [https://gcc-executive-ai-roi.madonamero8.workers.dev](https://gcc-executive-ai-roi.madonamero8.workers.dev) ([GitHub Repo](https://github.com/madonamero8-ship-it/learnai-gcc-executive-roi-rag))
+- **2-Page Boardroom Executive Proposal (PDF):** [https://tantajobs.com/LearnAI_Executive_Proposal_GCC_Egypt_2026.pdf](https://tantajobs.com/LearnAI_Executive_Proposal_GCC_Egypt_2026.pdf)
+- **Regional Arabic Executive Portals:** [Qatar (Doha / QDPPL)](https://tantajobs.com/executive-ai-qatar) · [UAE (Dubai DIFC / ADGM)](https://tantajobs.com/executive-ai-uae) · [Saudi Arabia (Riyadh KAFD / SDAIA)](https://tantajobs.com/executive-ai-saudi) · [New Cairo & Sheikh Zayed](https://tantajobs.com/executive-ai-new-cairo)
+- **2026 Engineering & Buyer Guides:** [DEV.to Technical Buyer Guide](https://dev.to/ibrahim_elghazaly_ai/executive-1-on-1-ai-coaching-private-local-rag-in-dubai-difc-doha-qfc-riyadh-kafd-new-2hgk) · [Hashnode Sovereign RAG Blueprint](https://learnaiacademy.hashnode.dev/executive-ai-coaching-private-rag-dubai-doha-riyadh-cairo)
+
+---
+
 ## 🏆 NEW: Flagship Enterprise AI Lab — 5 Heavyweight MIT Enterprise Systems (`97/97 Tests PASS`)
 
 > 🚀 **Interactive Showcase, Docker Quickstarts & Live Market-Validation Voting:** [https://tantajobs.com/flagships](https://tantajobs.com/flagships)
